@@ -1,0 +1,7 @@
+Action_ID,Outcome,Action,Priority,Owner,Due_Date,Closure_Evidence,Status
+NCSF-A01,GV.RR,Approve cybersecurity RACI and risk decision authority,High,Executive Sponsor,2027-01-20,Approved RACI and governance record,Open
+NCSF-A02,ID.AM,Reconcile asset supplier and data inventories,High,IT Manager,2027-02-05,Approved inventories with review date,Open
+NCSF-A03,PR.AA,Complete access review and resolve exceptions,High,IAM Owner,2027-02-12,Review report and exception closure evidence,Open
+NCSF-A04,DE.CM,Document monitoring coverage and alert review process,High,IT Security Lead,2027-02-25,Coverage report and redacted review evidence,Open
+NCSF-A05,RS.MA,Conduct incident response tabletop,Medium,IT Manager,2027-03-01,Exercise report and action log,Open
+NCSF-A06,RC.RP,Review recovery objectives and restore-test evidence,Medium,IT Manager,2027-03-05,Approved objectives and restore summary,Open
