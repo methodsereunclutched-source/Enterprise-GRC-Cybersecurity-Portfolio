@@ -1,0 +1,13 @@
+Evidence_ID,Trust_Service_Theme,Control_Theme,Evidence_Request,Owner,Period,Due_Date,Status,Reviewer_Check,Exception_ID
+SOC-E01,Security,Governance,Approved security policy and responsibility matrix,CISO / Security Lead,Current,2027-01-10,Requested,Check approval owner version and scope,
+SOC-E02,Security,Access provisioning,Sample access approvals and termination evidence,IAM Owner,Defined audit period,2027-01-12,Requested,Check population period approvals and timely removal,
+SOC-E03,Security,Periodic access review,Access review completion and exception summary,System Owners,Defined audit period,2027-01-12,Requested,Check systems covered reviewers and remediation,
+SOC-E04,Security,Change management,Sampled change tickets with approval testing and deployment evidence,Engineering Manager,Defined audit period,2027-01-15,Requested,Check traceability and emergency change handling,
+SOC-E05,Security,Logging and monitoring,Monitoring responsibilities alert review and escalation records,IT/Security Lead,Defined audit period,2027-01-15,Requested,Check scope period reviewer and escalation,
+SOC-E06,Security,Incident response,Incident plan and incident/tabletop records,Incident Owner,Defined audit period,2027-01-18,Requested,Check roles escalation and lessons learned,
+SOC-E07,Security,Vendor management,Vendor inventory due diligence and monitoring evidence,Vendor Risk Owner,Current and audit period,2027-01-18,Requested,Check critical suppliers review date and issues,
+SOC-E08,Security,Backup and recovery,Backup monitoring and restore test summary,IT Operations,Defined audit period,2027-01-20,Requested,Check scope outcomes failures and follow-up,
+SOC-E09,Security,Awareness,Training assignment and completion summary,HR/Security,Defined audit period,2027-01-22,Requested,Check population completion and overdue follow-up,
+SOC-E10,Availability,Service resilience,Availability commitments monitoring and incident records,Service Owner,Defined audit period,2027-01-22,Requested,Only if Availability category is in scope,
+SOC-E11,Confidentiality,Information handling,Classification access and disposal evidence,Data Owner,Defined audit period,2027-01-25,Requested,Only if Confidentiality category is in scope,
+SOC-E12,Privacy,Personal information lifecycle,Privacy notice data handling retention and rights evidence,Privacy Owner,Defined audit period,2027-01-25,Requested,Only if Privacy category is in scope
