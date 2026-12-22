@@ -1,0 +1,5 @@
+Sample_ID,Control_Theme,Population_Description,Population_Source,Period,Population_Size,Sample_Size,Selection_Rationale,Sample_Item_Reference,Evidence_Received,Test_Result,Exception_ID,Notes
+SAMP-01,Access provisioning,New user access requests,Owner-provided population export,Defined audit period,To confirm,Agree with auditor,Risk-based sample agreed with auditor,Not selected,Pending,Not tested,,Do not invent population or results
+SAMP-02,Change approvals,Production changes,Change management report,Defined audit period,To confirm,Agree with auditor,Risk-based sample agreed with auditor,Not selected,Pending,Not tested,,Auditor determines sample methodology
+SAMP-03,Access review,Periodic access certifications,Access review report,Defined audit period,To confirm,Agree with auditor,Select review instances based on period and risk,Not selected,Pending,Not tested,,Record actual item IDs only in authorised environment
+SAMP-04,Incident handling,Incidents logged during period,Incident register,Defined audit period,To confirm,Agree with auditor,Include relevant incident types and severity,Not selected,Pending,Not tested,,Redact personal and sensitive information
