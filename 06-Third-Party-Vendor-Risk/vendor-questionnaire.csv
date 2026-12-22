@@ -1,0 +1,13 @@
+Question_ID,Domain,Question,Evidence_Requested,Reviewer_Check,Status,Follow_Up,Owner
+VRQ-01,Governance,Does supplier maintain an approved security policy and assigned responsibilities?,Policy summary and responsibility statement,Check approval and review date,Not answered,,Vendor Contact
+VRQ-02,Assurance,Is independent security assurance relevant to this contracted service available?,Current report/certificate and scope,Check service scope period exceptions and qualifications,Not answered,,Vendor Risk Analyst
+VRQ-03,Access,How is supplier workforce and privileged access approved reviewed and removed?,Access control summary and review evidence,Check least privilege and termination process,Not answered,,Vendor Contact
+VRQ-04,Data Protection,What data is collected stored accessed retained and deleted?,Data flow and retention summary,Check data minimisation locations and deletion,Not answered,,Privacy Owner
+VRQ-05,Encryption,How is customer data protected in transit and at rest?,Security architecture/control summary,Check scope and exceptions; technical validation by qualified team,Not answered,,Security Owner
+VRQ-06,Incident Response,How and when does supplier notify customers of incidents?,Incident response summary and contract clause,Check notification obligations and contacts,Not answered,,Legal / Vendor Owner
+VRQ-07,Resilience,Does supplier test backup continuity and disaster recovery?,BCP/DR test summary,Check date scope outcomes and remediation,Not answered,,Business Owner
+VRQ-08,Vulnerability Management,How are vulnerabilities prioritised and remediated?,Process summary and remediation metrics,Check severity criteria exceptions and overdue items,Not answered,,Security Owner
+VRQ-09,Subprocessors,Are subprocessors used and how are they assessed/disclosed?,Subprocessor list and oversight process,Check contract notice and flow-down terms,Not answered,,Procurement
+VRQ-10,Change Management,How are material service/security changes communicated?,Change notification policy and contract terms,Check notification rights and review,Not answered,,Vendor Owner
+VRQ-11,Exit,Can customer data be exported and securely deleted at termination?,Exit and deletion process,Check format timing verification and assistance,Not answered,,Business Owner
+VRQ-12,Compliance,What legal regulatory and contractual obligations apply?,Compliance statement and contract schedules,Confirm applicability with legal/privacy,Not answered,,Legal / Privacy
