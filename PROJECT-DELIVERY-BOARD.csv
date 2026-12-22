@@ -1,0 +1,18 @@
+Project_ID,Project_Name,Phase,Task,Accountable_Role,Priority,Status,Dependency,Completion_Evidence
+NIST,NIST CSF 2.0,Initiation,Confirm purpose scope stakeholders and sponsor,Associate GRC Analyst,High,Not started,Sponsor input,Scope note
+NIST,NIST CSF 2.0,Evidence,Issue evidence requests and track receipt,Associate GRC Analyst,High,Not started,Scope approved,Evidence tracker
+NIST,NIST CSF 2.0,Assessment,Build current and target profiles,Associate GRC Analyst,High,Not started,Evidence review,Profile with rationale
+NIST,NIST CSF 2.0,Reporting,Validate gaps and present improvement plan,Associate GRC Analyst,High,Not started,Profile complete,Management summary
+ISO,ISO 27001,Initiation,Confirm ISMS boundary and interested parties,Associate GRC Analyst,High,Not started,Sponsor input,Scope draft
+ISO,ISO 27001,Assessment,Review clauses and evidence,Associate GRC Analyst,High,Not started,Licensed standard,Evidence-linked gap log
+ISO,ISO 27001,Assessment,Prepare SoA working register,Associate GRC Analyst,High,Not started,Risk treatment,SoA working register
+ISO,ISO 27001,Reporting,Agree actions and report gaps,Associate GRC Analyst,Medium,Not started,Owner validation,Management report
+RISK,Risk Register,Initiation,Agree risk criteria and appetite,Associate GRC Analyst,High,Not started,Risk owner input,Approved criteria
+RISK,Risk Register,Assessment,Write and score risk scenarios,Associate GRC Analyst,High,Not started,Business context,Risk register
+RISK,Risk Register,Treatment,Assign treatment owners and due dates,Associate GRC Analyst,High,Not started,Risk review,Treatment plan
+SOC2,SOC 2,Initiation,Confirm system boundary and audit objective,Associate GRC Analyst,High,Not started,Service owner,System scope
+SOC2,SOC 2,Evidence,Track requests samples and exceptions,Associate GRC Analyst,High,Not started,Control owner list,Evidence tracker
+SOC2,SOC 2,Reporting,Prepare readiness summary,Associate GRC Analyst,Medium,Not started,Exception review,Readiness memo
+TPRM,Vendor Risk,Initiation,Register supplier and determine tier,Associate GRC Analyst,High,Not started,Business owner,Vendor inventory
+TPRM,Vendor Risk,Assessment,Issue questionnaire and review assurance evidence,Associate GRC Analyst,High,Not started,Supplier response,Evidence review
+TPRM,Vendor Risk,Treatment,Document decision and remediation plan,Associate GRC Analyst,High,Not started,Risk owner review,Decision memo
