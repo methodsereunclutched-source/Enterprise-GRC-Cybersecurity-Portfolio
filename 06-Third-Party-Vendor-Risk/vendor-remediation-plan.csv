@@ -1,0 +1,7 @@
+Action_ID,Risk_ID,Vendor_ID,Action,Owner,Priority,Due_Date,Closure_Evidence,Status
+VRA-01,VR-01,VEN-001,Review supplier data flow access retention and deletion,Vendor Risk Owner,High,2027-02-15,Reviewed evidence and documented residual risk,Open
+VRA-02,VR-02,VEN-001,Obtain continuity and recovery assurance,Customer Operations,High,2027-02-20,Current test summary and business decision,Open
+VRA-03,VR-03,VEN-001,Validate subprocessor inventory and oversight,Procurement,High,2027-02-25,Subprocessor list and contract review,Open
+VRA-04,VR-04,VEN-001,Obtain legal review of incident notification terms,Legal / Vendor Owner,High,2027-02-15,Approved contract review,Open
+VRA-05,VR-05,VEN-001,Review supplier access governance evidence,IAM Owner,High,2027-02-20,Access review summary,Open
+VRA-06,VR-06,VEN-001,Confirm data export and deletion at termination,Data Owner,Medium,2027-03-01,Contract clause and deletion confirmation process,Open
