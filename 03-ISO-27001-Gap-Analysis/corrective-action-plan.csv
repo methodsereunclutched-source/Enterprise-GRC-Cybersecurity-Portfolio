@@ -1,0 +1,8 @@
+Action_ID,Gap_Reference,Action,Owner,Priority,Due_Date,Closure_Evidence,Effectiveness_Check,Status
+ISO-A01,ISO-01,Approve ISMS scope including cloud and supplier interfaces,ISMS Sponsor,High,2027-01-20,Approved scope and interface map,Confirm services and dependencies covered,Open
+ISO-A02,ISO-02,Approve policy and formalise ISMS accountability,Executive Sponsor,High,2027-01-25,Approved policy and RACI,Sample communication and owner acknowledgement,Open
+ISO-A03,ISO-03,Approve risk criteria and information security objectives,Risk Manager,High,2027-02-01,Approved methodology and objectives,Review risk assessment and monitoring,Open
+ISO-A04,ISO-04,Define role competence requirements and awareness coverage,HR / Security Lead,Medium,2027-02-10,Competence matrix and training report,Sample completion and follow-up,Open
+ISO-A05,ISO-05,Complete risk treatment and SoA owner review,ISMS Coordinator,High,2027-02-15,Approved treatment plan and SoA,Verify links to risks and approvals,Open
+ISO-A06,ISO-06,Establish internal audit and management review evidence,Internal Audit / Sponsor,High,2027-02-25,Audit programme and review minutes,Track decisions and findings to closure,Open
+ISO-A07,ISO-07,Implement root-cause and corrective action tracking,ISMS Coordinator,Medium,2027-03-01,Corrective action log,Verify action addresses cause,Open
