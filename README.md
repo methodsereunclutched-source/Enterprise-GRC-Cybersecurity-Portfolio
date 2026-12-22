@@ -1,8 +1,6 @@
 # Enterprise GRC & Cybersecurity Portfolio
 
-Practical, defensive, non-technical GRC assessment projects for an Associate GRC Analyst.
-
-> All organisations, risks, evidence states, scores and findings are fictional simulations. These are learning exercises, not client engagements, formal audits, certifications or attestations.
+Practical, defensive, non-technical portfolio projects for an Associate GRC Analyst. All organisations, evidence states, findings and ratings are fictional learning simulations—not client engagements, formal audits, certifications or attestations.
 
 ## Projects
 1. [Agentic capability defensive assessment](01-Agentic-Offensive-Framework-GRC/)
@@ -13,31 +11,31 @@ Practical, defensive, non-technical GRC assessment projects for an Associate GRC
 6. [Third-party vendor risk assessment](06-Third-Party-Vendor-Risk/)
 
 ## Open-source toolchain
-- Git (open source) for version control.
-- LibreOffice Calc for risk registers, evidence trackers and scoring.
-- Markdown and CSV for portable documentation.
-- OpenProject Community Edition for tasks, owners, milestones and dependencies.
-- diagrams.net / draw.io for fictional scope and process diagrams.
-- GitHub hosts this public portfolio; GitHub is a hosted proprietary service, while Git is open source.
+- LibreOffice Calc: risk registers, evidence trackers, scoring and control mapping.
+- OpenProject Community Edition: project tasks, owners, due dates, dependencies and milestones.
+- Git: open-source version control; GitHub hosts this public portfolio.
+- Markdown and CSV: portable documentation and structured data.
+- diagrams.net / draw.io: scope, process and data-flow diagrams.
 
-Jira, ServiceNow GRC, RSA Archer, AuditBoard and OneTrust are proprietary products, not open-source tools. This portfolio uses OpenProject for project management. Its task/owner/status workflow is transferable to Jira-style workflows, but no Jira experience is claimed.
+Jira, ServiceNow GRC, RSA Archer, AuditBoard and OneTrust are proprietary products, not open-source tools. This portfolio uses OpenProject for project management. Its workflow concepts transfer to Jira, but no Jira product experience is claimed.
 
-## How to complete each project
-1. Read the project guide and confirm the fictional scope.
-2. Create an OpenProject board with phases, tasks, owners and due dates.
-3. Open CSV templates in LibreOffice Calc.
-4. Request and review evidence using IDs; distinguish design, implementation and operation.
-5. Mark missing information as “not evidenced” rather than assuming a control is absent.
-6. Link risks, gaps, actions, owners and due dates.
-7. Validate findings with the fictional process owner and prepare management reporting.
-8. Commit updates to GitHub with clear messages.
+## Project workflow
+1. Read the scenario, objective, scope and limitations.
+2. Create an OpenProject project and use `PROJECT-DELIVERY-BOARD.csv` for tasks.
+3. Confirm stakeholders, scope, owners, review period and decision authority.
+4. Open CSV templates in LibreOffice Calc.
+5. Request evidence using unique IDs; check source, owner, date, scope, approval, completeness and operating period.
+6. Distinguish missing evidence from a confirmed control failure.
+7. Link findings to risks, owners, remediation actions, due dates and closure evidence.
+8. Validate factual accuracy with stakeholders; prepare a management report.
+9. Commit revisions with clear Git messages and maintain change history.
 
-Never upload real personal, patient, client, credential, contract or confidential audit data.
-
-## Learning sequence
-Week 1: NIST CSF 2.0. Week 2: ISO 27001. Week 3: Risk register and SOC 2 evidence readiness. Week 4: Third-party risk.
+## Four-week learning sequence
+Week 1: NIST CSF 2.0. Week 2: ISO 27001. Week 3: Risk register and SOC 2. Week 4: Third-party risk.
 
 ## Interview positioning
-“I developed simulated end-to-end GRC assessment projects using open-source tools. I can explain scoping, stakeholder coordination, control mapping, evidence requests and quality review, risk documentation, gap analysis, remediation tracking and management reporting. I distinguish these learning simulations from formal audits and client work.”
+“I built simulated end-to-end GRC assessment projects using open-source tools. I can explain scoping, stakeholder coordination, control mapping, evidence requests and quality review, risk documentation, gap analysis, remediation tracking and management reporting. I clearly distinguish learning simulations from formal audits and client work.”
 
-ISO/IEC 27001 and AICPA SOC 2 materials are copyrighted. Use authorised copies for exact requirements; this repository does not reproduce protected standard text.
+Never publish credentials, tokens, personal or patient data, client contracts, unredacted audit reports or confidential architecture. Public GitHub is not an evidence vault.
+
+ISO/IEC 27001 and AICPA SOC 2 materials are copyrighted. Use authorised copies for exact requirements. The project files provide trackers and paraphrased themes, not reproductions of protected standards.
