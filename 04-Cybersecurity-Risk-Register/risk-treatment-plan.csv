@@ -1,0 +1,11 @@
+Action_ID,Risk_ID,Action,Owner,Priority,Due_Date,Closure_Evidence,Status,Escalation_Trigger
+RA-01,R-01,Complete access review and resolve exceptions,IAM Owner,High,2027-01-31,Approved review and exception closure,Open,Unresolved privileged access
+RA-02,R-02,Refresh payment supplier due diligence,Vendor Risk Owner,High,2027-02-15,Completed review and risk decision,Open,Material supplier issue
+RA-03,R-03,Obtain restore test summary and track actions,IT Manager,High,2027-02-20,Restore report and action closure,Open,Critical service recovery unproven
+RA-04,R-04,Map customer data to access retention and deletion rules,Privacy Owner,High,2027-02-28,Approved data lifecycle register,Open,Unapproved sensitive data use
+RA-05,R-05,Sample change records and improve traceability,Change Manager,Medium,2027-03-01,Review and updated workflow,Open,Repeated unauthorised changes
+RA-06,R-06,Document monitoring coverage alert owner and escalation,IT Security Lead,High,2027-02-15,Responsibility matrix and review records,Open,Critical alerts not owned
+RA-07,R-07,Define role-based awareness and completion monitoring,HR / Security Lead,Medium,2027-03-10,Training plan and completion summary,Open,High-risk groups not covered
+RA-08,R-08,Conduct incident response tabletop,Incident Response Owner,High,2027-03-15,Exercise report and action tracker,Open,No response capability evidence
+RA-09,R-09,Reconcile asset inventory and assign owners,IT Asset Owner,Medium,2027-03-20,Approved inventory,Open,Critical assets unowned
+RA-10,R-10,Approve risk scoring and escalation authority,Executive Sponsor,High,2027-01-31,Approved methodology and minutes,Open,No risk acceptance authority
