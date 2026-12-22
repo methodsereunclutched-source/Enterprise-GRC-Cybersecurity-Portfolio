@@ -1,0 +1,8 @@
+Review_ID,Standard_Reference,Review_Topic,Analyst_Check,Example_Evidence,Status,Gap_or_Observation,Owner,Priority,Action_ID
+ISO-01,Clause 4,Context and scope,Are relevant issues interested parties and ISMS boundaries determined?,Context analysis and approved ISMS scope,Pending evidence,Cloud and supplier interfaces need validation,ISMS Sponsor,High,ISO-A01
+ISO-02,Clause 5,Leadership,Is leadership commitment policy and accountability evidenced?,Approved policy and role assignments,Pending evidence,Formal accountability needs confirmation,Executive Sponsor,High,ISO-A02
+ISO-03,Clause 6,Planning,Are risks objectives and treatment addressed?,Risk methodology register and objectives,Pending evidence,Risk criteria and objective tracking need review,Risk Manager,High,ISO-A03
+ISO-04,Clause 7,Support,Are competence awareness communication and documented information addressed?,Training and document control records,Pending evidence,Role-based competence evidence pending,HR / ISMS Coordinator,Medium,ISO-A04
+ISO-05,Clause 8,Operation,Are risk assessment and treatment performed as planned?,Risk assessment and treatment approvals,Pending evidence,No completed treatment sample reviewed,ISMS Coordinator,High,ISO-A05
+ISO-06,Clause 9,Performance evaluation,Are monitoring internal audit and management review addressed?,Metrics audit programme and review minutes,Pending evidence,Audit and management review evidence pending,Internal Audit,High,ISO-A06
+ISO-07,Clause 10,Improvement,Are corrective actions and continual improvement tracked?,Corrective action and root-cause records,Pending evidence,Effectiveness evidence pending,ISMS Coordinator,Medium,ISO-A07
