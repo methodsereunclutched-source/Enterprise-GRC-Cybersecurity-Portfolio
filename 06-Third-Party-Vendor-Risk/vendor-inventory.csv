@@ -1,0 +1,4 @@
+Vendor_ID,Vendor_Name,Fictional,Service,Owner,Data_Processed,Sensitivity,Integration,Service_Criticality,Subprocessors,Contract_Renewal,Inherent_Tier,Last_Assessment,Next_Review,Status
+VEN-001,CloudDesk Support,Yes,Cloud customer support platform,Customer Operations Director,Customer names contact details and support tickets,Confidential,SSO and support API,High,To confirm,2027-06-30,High,Not assessed,2027-03-31,In progress
+VEN-002,PayrollWorks,Yes,Payroll processing,HR Director,Employee payroll and tax information,Restricted,Secure file exchange,High,To confirm,2027-09-30,Critical,Not assessed,2027-03-31,Pending
+VEN-003,OfficePrint,Yes,Office printing service,Facilities Manager,Limited business documents,Internal,Managed print network,Moderate,To confirm,2027-12-31,Moderate,Not assessed,2027-06-30,Pending
