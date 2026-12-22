@@ -1,0 +1,5 @@
+SoA_ID,Annex_A_Reference,Control_Topic_Paraphrase,Related_Risk_ID,Applicability,Justification,Implementation_Status,Evidence_ID,Control_Owner,Approval_Status,Notes
+SOA-01,A.5,Organisational control topics,ISO-R01,To assess,Determine from risks treatment and obligations,Not assessed,,ISMS Coordinator,Pending,Validate exact reference using licensed standard
+SOA-02,A.6,People control topics,ISO-R02,To assess,Determine from workforce and access risks,Not assessed,,HR / Security Lead,Pending,Training alone is not sufficient
+SOA-03,A.7,Physical control topics,ISO-R03,To assess,Determine from locations and physical risks,Not assessed,,Facilities Owner,Pending,Assess offices and hosting arrangements
+SOA-04,A.8,Technological control topics,ISO-R04,To assess,Determine from system and data risks,Not assessed,,IT Manager,Pending,Technical owners validate implementation
