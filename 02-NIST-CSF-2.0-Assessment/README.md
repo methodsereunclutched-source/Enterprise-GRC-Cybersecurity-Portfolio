@@ -3,35 +3,57 @@
 **Role:** Associate GRC Analyst (simulation) | **Organisation:** Northstar Community Health (fictional) | **Tools:** LibreOffice Calc, GitHub, Markdown/CSV, OpenProject Community Edition | **Timebox:** 5–7 working days
 
 ## Objective
-Assess the organisation's cybersecurity programme against relevant NIST CSF 2.0 outcomes. Deliver a scope statement, evidence tracker, Current Profile, Target Profile, prioritised improvement plan and management summary.
+Assess selected cybersecurity outcomes using NIST CSF 2.0. Deliver scope, evidence tracker, Current Profile, Target Profile, gap analysis, improvement plan and management summary.
 
-NIST CSF 2.0 has six Functions: Govern, Identify, Protect, Detect, Respond and Recover. It describes cybersecurity outcomes; it does not prescribe a single implementation or universal maturity score. The 0–3 evidence indicator in this exercise is a local learning aid, not an official NIST maturity rating.
+NIST CSF 2.0 is an outcomes-based framework. Organisational Profiles describe the current and/or target cybersecurity posture in terms of CSF Core outcomes. Profiles should be tailored to mission objectives, stakeholder expectations, threats, requirements and available resources. This exercise begins at category level; refine relevant categories to exact subcategory outcomes using the official Core. Our local evidence labels are not official NIST maturity ratings.
 
-## Scenario and scope
-Northstar has 450 staff, two clinics, a cloud patient scheduling service, Microsoft 365, managed laptops, payroll supplier and a small IT team. Scope: governance, assets/suppliers, identity/access governance, awareness, data protection, monitoring oversight, incident response and recovery. Exclude penetration testing, scanning, configuration testing and legal opinions.
+## Scenario
+Northstar Community Health is fictional: 450 staff, two clinics, cloud patient scheduling, Microsoft 365, managed laptops, a payroll supplier and a small IT team. Scope includes governance, assets/suppliers, identity/access, awareness, data protection, monitoring oversight, incident response and recovery. Excludes penetration testing, scanning, configuration testing and legal opinions.
+
+## Start here
+1. Follow `openproject-board-setup.md` to create the project and Kanban board in your OpenProject Community Edition instance. I cannot create a live board without access to your instance.
+2. Import or manually enter `openproject-work-packages.csv` as work packages.
+3. Use `evidence-checklist.csv` to issue requests and record actual receipt/review status.
+4. Use `current-profile.csv` to document what the evidence shows today. Current statuses in this starter file are simulated assumptions—not verified findings.
+5. Use `target-profile.csv` to propose desired outcomes, then validate and agree these with the sponsor and owners.
+6. Compare profiles and update `improvement-plan.csv`; use `management-summary.md` for reporting.
 
 ## Step-by-step: zero to completion
-1. **Initiate:** Create an OpenProject project. Add kickoff, scope, stakeholder mapping, evidence requests, review, profile scoring, gap validation, improvement plan, report and closeout tasks. Assign fictional roles: sponsor, IT manager, HR, privacy lead, operations and vendor manager.
-2. **Understand context:** Identify critical services, information types, users, suppliers and dependencies. Draft a one-page scope and list assumptions.
-3. **Select outcomes:** Use the official NIST CSF 2.0 Core. Select applicable outcomes; record why each is relevant. Do not mechanically claim every outcome applies.
-4. **Request evidence:** Ask for approved policies, asset inventory, risk register, access review summary, training completion, incident plan/exercise, backup/restore summary and supplier reviews. Track requests in evidence-checklist.csv.
-5. **Review evidence:** Check source, owner, approval, date, period, completeness and relevance. Distinguish documented design, implementation and operating evidence. Record “not supplied” or “insufficient” accurately.
-6. **Build Current Profile:** For each selected outcome record status and supporting evidence IDs. Local scale: 0 no evidence supplied; 1 informal/partial; 2 documented; 3 implemented with sampled operating evidence. State confidence and limitations.
-7. **Build Target Profile:** Discuss desired outcomes with the sponsor and owners. Prioritise based on business criticality, risk, obligations and resources. A target need not be 3 for every outcome.
-8. **Analyse gaps:** Compare current and target status. Describe business impact, link risks and evidence IDs, identify dependencies and quick wins.
-9. **Plan improvements:** Assign action, accountable owner, priority, due date, dependency and closure evidence. GRC tracks; technical teams implement technical changes.
-10. **Report and close:** Summarise scope, method, strengths, priority gaps, decisions and limitations. Validate factual accuracy with owners and record lessons learned.
+1. Initiate: confirm sponsor, decision authority, scope, stakeholders and reporting expectations.
+2. Understand context: identify critical services, information, users, suppliers and dependencies.
+3. Select outcomes: use official CSF 2.0 Core; document applicability rationale.
+4. Request evidence: request approved policies, asset inventory, risk register, access review, training, incident plan/exercise, restore summary and supplier reviews.
+5. Review evidence: check source, owner, approval, date, period, completeness and relevance. Distinguish design, implementation and operating evidence.
+6. Build Current Profile: record what outcomes are currently achieved and how, supported by evidence references and confidence.
+7. Build Target Profile: agree desired outcomes based on risk, business priorities, resources and anticipated change.
+8. Analyse gaps: compare current/target, identify risk impact, dependencies and quick wins.
+9. Plan improvements: assign action, accountable owner, priority, due date and closure evidence.
+10. Report: validate factual accuracy with owners; present limitations, decisions and next steps.
+
+## Local evidence quality labels
+- Not received: no artefact supplied.
+- Insufficient: artefact supplied but does not answer the request or lacks scope/period/approval.
+- Design evidence: policy/process describes intended control.
+- Implementation evidence: shows control was put in place.
+- Operating evidence: records demonstrate it operated over a relevant period.
+- Verified: reviewer checked provenance, scope, period and completeness. Only use after actual review.
+
+Do not treat missing evidence as proof of control failure. Record it as an evidence gap pending clarification.
 
 ## Deliverables
-- csf-assessment.csv – outcome selection and Current/Target Profile.
-- evidence-checklist.csv – requests and review.
-- improvement-plan.csv – remediation actions.
-- management-summary.md – executive report.
-
-## Completion criteria
-Scope approved in the scenario; outcomes justified; profile statuses traceable to evidence or labelled unknown; gaps linked to owners/actions; management decisions and limitations documented.
+- `current-profile.csv`
+- `target-profile.csv`
+- `evidence-checklist.csv`
+- `improvement-plan.csv`
+- `openproject-work-packages.csv`
+- `openproject-board-setup.md`
+- `management-summary.md`
 
 ## Interview explanation
-“I used NIST CSF 2.0 to structure a simulated baseline across all six Functions. I scoped the review, selected relevant outcomes, designed evidence requests, reviewed evidence quality, compared Current and Target Profiles and developed a prioritised improvement plan. My local 0–3 scale was an evidence indicator, not an official NIST score.”
+“I built a simulated NIST CSF 2.0 assessment. I scoped the review, selected relevant outcomes, coordinated evidence requests, assessed evidence quality, documented a Current Profile and facilitated a Target Profile discussion. I compared the profiles and created a prioritised improvement plan with owners and closure evidence. The scenario is a learning simulation, not a client assessment.”
 
-Reference: https://www.nist.gov/cyberframework
+## Official references
+- NIST CSF 2.0: https://www.nist.gov/cyberframework
+- NIST SP 1301, Creating and Using Organizational Profiles: https://csrc.nist.gov/pubs/sp/1301/final
+- NIST CSF 2.0 Organizational Profile resources: https://www.nist.gov/cyberframework/profiles
+- OpenProject board documentation: https://www.openproject.org/docs/getting-started/boards-introduction/
