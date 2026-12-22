@@ -1,0 +1,13 @@
+Evidence_ID,Outcome_ID,Evidence_Request,Owner,Period,Status,Reviewer_Check,Notes
+NCSF-E01,GV.OC,Service catalogue and critical service list,Operations Lead,Current,Requested,Confirm service owner and business criticality,
+NCSF-E02,GV.RR,Cybersecurity roles and RACI,Executive Sponsor,Current,Requested,Check approval and review date,
+NCSF-E03,GV.PO,Approved cybersecurity policies,IT Manager,Current,Requested,Check version approval scope and exceptions,
+NCSF-E04,GV.RM,Risk methodology and cyber risk register,Risk Owner,Current,Requested,Check criteria owners and acceptance,
+NCSF-E05,ID.AM,Asset and supplier inventory,IT Manager,Current,Requested,Check completeness and review date,
+NCSF-E06,ID.RA,Risk assessment and treatment status,IT Manager,Last 12 months,Requested,Check scope approvals and actions,
+NCSF-E07,PR.AA,Access review completion summary,IAM Owner,Last review cycle,Requested,Check systems covered approvers and exceptions,
+NCSF-E08,PR.AT,Security awareness completion report,HR,Last 12 months,Requested,Check audience completion and overdue follow-up,
+NCSF-E09,PR.DS,Data classification and retention policy,Privacy Lead,Current,Requested,Check approval and data owner roles,
+NCSF-E10,DE.CM,Monitoring coverage and alert review summary,IT Security Lead,Last 3 months,Requested,Check coverage frequency and escalation,
+NCSF-E11,RS.MA,Incident plan and exercise summary,IT Manager,Last 12 months,Requested,Check roles escalation and lessons,
+NCSF-E12,RC.RP,Backup and restore test summary,IT Manager,Last 12 months,Requested,Check scope results and follow-up,
