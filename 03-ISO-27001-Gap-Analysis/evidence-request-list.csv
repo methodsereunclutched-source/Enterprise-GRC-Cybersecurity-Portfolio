@@ -1,0 +1,11 @@
+Evidence_ID,Domain,Requested_Artefact,Owner,Period,Status,Reviewer_Check,Gap_Link
+ISO-E01,ISMS scope,Approved scope and interface description,ISMS Sponsor,Current,Requested,Check boundaries services suppliers and exclusions,ISO-01
+ISO-E02,Context,Interested parties and requirements register,ISMS Coordinator,Current,Requested,Check owners review date and obligations,ISO-01
+ISO-E03,Leadership,Approved security policy and roles,Executive Sponsor,Current,Requested,Check approval version and communication,ISO-02
+ISO-E04,Risk,Risk methodology and information security risk register,Risk Manager,Current,Requested,Check criteria owners analysis and evaluation,ISO-03
+ISO-E05,Treatment,Risk treatment plan and approvals,ISMS Coordinator,Current,Requested,Check control selection and risk acceptance,ISO-05
+ISO-E06,SoA,Statement of Applicability,ISMS Coordinator,Current,Requested,Check inclusion/exclusion rationale and status,ISO-05
+ISO-E07,Competence,Training and competence records,HR,Last 12 months,Requested,Check role relevance and overdue follow-up,ISO-04
+ISO-E08,Internal audit,Internal audit programme and report,Internal Audit,Last cycle,Requested,Check scope findings and follow-up,ISO-06
+ISO-E09,Management review,Management review minutes and decisions,Executive Sponsor,Last cycle,Requested,Check inputs decisions and actions,ISO-06
+ISO-E10,Corrective action,Nonconformity and corrective action log,ISMS Coordinator,Current,Requested,Check root cause due date and effectiveness,ISO-07
