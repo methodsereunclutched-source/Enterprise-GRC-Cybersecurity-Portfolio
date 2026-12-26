@@ -42,3 +42,7 @@ Every displayed number reconciles to a source register; formulas and definitions
 ![Illustrative executive dashboard overview](scenario-visuals/05-executive-dashboard-overview.svg)
 
 See [dashboard source data](dashboard-source-data.csv), [metric definitions](dashboard-metrics.csv), [trend history](risk-trend-history.csv) and the [full dashboard mockup](illustrative-executive-dashboard.svg). All metrics are synthetic and should be recalculated from the working registers before use.
+
+
+## Reconciliation note
+The sample dashboard source file is a synthetic snapshot dated 25 December 2026. It shows 10 open risks, 4 high/critical findings, 2 implemented controls, 7 partially implemented controls, 2 not implemented controls, 6 not assessed controls, 4 validated evidence records, 8 partially validated records and 8 unavailable records. Recalculate these metrics from source registers after changing any sample records.
