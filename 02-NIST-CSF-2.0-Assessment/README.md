@@ -57,3 +57,9 @@ Do not treat missing evidence as proof of control failure. Record it as an evide
 - NIST SP 1301, Creating and Using Organizational Profiles: https://csrc.nist.gov/pubs/sp/1301/final
 - NIST CSF 2.0 Organizational Profile resources: https://www.nist.gov/cyberframework/profiles
 - OpenProject board documentation: https://www.openproject.org/docs/getting-started/boards-introduction/
+
+
+## Scenario visual
+![Illustrative Current and Target Profile mockup](scenario-visuals/01-current-target-profile.svg)
+
+The image is an illustrative scenario mockup, not a screenshot of a live system. The category bars are visual cues only, not official NIST scores.
