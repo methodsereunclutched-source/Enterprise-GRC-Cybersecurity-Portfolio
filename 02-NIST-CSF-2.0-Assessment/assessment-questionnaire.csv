@@ -1,0 +1,13 @@
+Question_ID,CSF_Function,CSF_Category,Question,Requested_Evidence,Owner_Role,Response_Options,Assessment_Notes
+Q-01,Govern,GV.OC,Has the organisation documented its mission critical services and dependencies?,Approved service catalogue and dependency map,Service Owner,Yes;Partial;No;Unknown,Confirm service owner and last review
+Q-02,Govern,GV.RR,Are cybersecurity roles and decision authorities formally assigned?,Approved RACI and governance minutes,Executive Sponsor,Yes;Partial;No;Unknown,Check approval and escalation authority
+Q-03,Govern,GV.PO,Are security policies approved current communicated and reviewed?,Policy set approval and acknowledgement records,Policy Owner,Yes;Partial;No;Unknown,Policy existence alone does not prove operation
+Q-04,Govern,GV.RM,Are risk appetite scoring criteria and acceptance authorities approved?,Risk methodology and signed risk register,Chief Risk Owner,Yes;Partial;No;Unknown,Analyst must not accept risk
+Q-05,Identify,ID.AM,Is there a maintained inventory of assets services and suppliers?,Asset and supplier inventory with owner/review date,IT Asset Owner,Yes;Partial;No;Unknown,Assess completeness and ownership
+Q-06,Identify,ID.RA,Are risks assessed periodically and after significant changes?,Risk assessment history and treatment tracking,System Risk Owner,Yes;Partial;No;Unknown,Review dates and approval
+Q-07,Protect,PR.AA,Are user identities and access rights approved and periodically reviewed?,Access policy and completed access certifications,IAM Manager,Yes;Partial;No;Unknown,Check population coverage and exception closure
+Q-08,Protect,PR.AT,Is role-relevant security awareness assigned and completion monitored?,Training assignment and completion summary,HR Security Lead,Yes;Partial;No;Unknown,Check population and overdue follow-up
+Q-09,Protect,PR.DS,Are data classification retention and handling requirements defined?,Data classification and retention schedules,Privacy Officer,Yes;Partial;No;Unknown,Check approved owner and scope
+Q-10,Detect,DE.CM,Are critical systems monitored and alerts reviewed by assigned personnel?,Monitoring responsibility and redacted review records,Security Operations Lead,Yes;Partial;No;Unknown,Policy does not prove operation
+Q-11,Respond,RS.MA,Are incident roles escalation and response procedures documented and exercised?,Incident plan and tabletop/exercise summary,Incident Response Owner,Yes;Partial;No;Unknown,Check lessons and actions
+Q-12,Recover,RC.RP,Are recovery plans tested and corrective actions tracked?,Restore or recovery exercise summary and actions,Continuity Manager,Yes;Partial;No;Unknown,Check objectives and results
