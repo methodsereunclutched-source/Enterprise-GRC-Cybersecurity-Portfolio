@@ -38,3 +38,9 @@ Every selected control has a scope decision, owner, evidence request, implementa
 
 ## Official reference
 NIST SP 800-53 Rev. 5: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+
+## Scenario visual
+![Illustrative control matrix review mockup](scenario-visuals/02-control-matrix-review.svg)
+
+This is a synthetic scenario mockup, not a screenshot from an actual organisation or audit platform.
