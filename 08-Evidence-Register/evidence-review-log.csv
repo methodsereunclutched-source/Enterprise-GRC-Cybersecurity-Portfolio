@@ -1,0 +1,10 @@
+Review_ID,Evidence_ID,Review_Check,Expected_Attribute,Result,Reviewer_Note,Follow_Up
+ER-001,EVD-001,Provenance,Owner and source identified,Pass,Scenario owner and synthetic source recorded,None
+ER-002,EVD-001,Scope,Services in assessment scope represented,Pass,Three critical services listed,None
+ER-003,EVD-002,Approval,Current authorised approval,Fail,Draft RACI has no approval signature,Obtain approved RACI
+ER-004,EVD-004,Completeness,Population and coverage denominator,Fail,Population denominator absent,Request complete population and exclusions
+ER-005,EVD-004,Operation,Exceptions have disposition and closure,Partial,Two exceptions listed; closure evidence absent,Request exception closure records
+ER-006,EVD-006,Period,Evidence covers assessment period,Partial,Policy current but no period-based configuration export,Request coverage report
+ER-007,EVD-011,Approval,Plan approval and review date,Pass,Approval field and date present,None
+ER-008,EVD-012,Operation,Exercise took place during review period,Unable to verify,No exercise artefact supplied,Ask owner; do not infer non-performance until confirmed
+ER-009,EVD-016,Scope,Assurance report covers supplier service in scope,Unable to verify,Questionnaire only; no SOC 2 report supplied,Request report and scope/period details
