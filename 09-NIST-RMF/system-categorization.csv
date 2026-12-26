@@ -1,0 +1,4 @@
+Information_Type,Description,Confidentiality_Impact,Integrity_Impact,Availability_Impact,Provisional_Rationale,Owner_Validation,Decision_Status
+Patient contact and appointment details,Limited identity and appointment scheduling data,Moderate,Moderate,Moderate,Unauthorised disclosure could affect privacy; inaccurate records could disrupt appointments; outage delays care coordination,Information Owner and Privacy Officer,Provisional only
+Public clinic location and hours,Publicly available operational information,Low,Low,Low,Disclosure is intended; integrity and availability impact is limited,Service Owner,Provisional only
+System configuration and integration credentials metadata,Security-relevant configuration and service integration information,Moderate,Moderate,Moderate,Disclosure or modification could enable service compromise; availability affects scheduling,IT System Owner,Provisional only
