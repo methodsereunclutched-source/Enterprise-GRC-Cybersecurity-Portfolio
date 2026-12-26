@@ -78,3 +78,13 @@ Create a project named `Northstar Community Health – Enterprise GRC Simulation
 
 ## Interview positioning
 “I completed an end-to-end fictional enterprise GRC simulation using open-source tools. I scoped NIST CSF 2.0 outcomes, mapped selected NIST SP 800-53 controls, maintained evidence traceability, documented risk, followed the RMF lifecycle, tracked POA&M actions, assessed a supplier and prepared an executive dashboard. I can explain evidence limitations and management decision boundaries. These are portfolio simulations, not client audit engagements.”
+
+
+## Additional scenario walkthroughs
+- NIST CSF: [organisation profile](02-NIST-CSF-2.0-Assessment/organisation-profile.md), [questionnaire](02-NIST-CSF-2.0-Assessment/assessment-questionnaire.csv), [gap analysis](02-NIST-CSF-2.0-Assessment/gap-analysis.csv).
+- 800-53: [control matrix](07-NIST-800-53-Control-Matrix/control-matrix.csv), [assessment procedures](07-NIST-800-53-Control-Matrix/assessment-procedures.csv), [sample findings](07-NIST-800-53-Control-Matrix/control-findings.csv).
+- Evidence: [evidence register](08-Evidence-Register/evidence-register.csv), [review log](08-Evidence-Register/evidence-review-log.csv).
+- RMF: [lifecycle](09-NIST-RMF/rmf-lifecycle.csv), [categorisation](09-NIST-RMF/system-categorization.csv), [artifact register](09-NIST-RMF/rmf-artifact-register.csv).
+- POA&M: [action register](10-POAM/poam-register.csv), [milestones](10-POAM/poam-milestones.csv).
+- Vendor: [SOC 2 report review checklist](06-Third-Party-Vendor-Risk/soc2-report-review-checklist.csv) and [review guide](06-Third-Party-Vendor-Risk/soc2-report-review-guide.md).
+- Dashboard: [metric definitions](11-Executive-Dashboard/dashboard-metrics.csv), [source data](11-Executive-Dashboard/dashboard-source-data.csv), [trend history](11-Executive-Dashboard/risk-trend-history.csv).
