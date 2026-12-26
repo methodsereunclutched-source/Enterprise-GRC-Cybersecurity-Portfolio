@@ -36,3 +36,9 @@ Build a management-level view of open risks, high-risk findings, control status,
 
 ## Completion criteria
 Every displayed number reconciles to a source register; formulas and definitions are documented; unknowns and limitations are visible; trend claims use comparable periods; management decisions are explicit.
+
+
+## Scenario visual
+![Illustrative executive dashboard overview](scenario-visuals/05-executive-dashboard-overview.svg)
+
+See [dashboard source data](dashboard-source-data.csv), [metric definitions](dashboard-metrics.csv), [trend history](risk-trend-history.csv) and the [full dashboard mockup](illustrative-executive-dashboard.svg). All metrics are synthetic and should be recalculated from the working registers before use.
