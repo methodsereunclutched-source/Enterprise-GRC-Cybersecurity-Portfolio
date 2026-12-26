@@ -1,0 +1,13 @@
+Milestone_ID,POAM_ID,Milestone,Owner,Target_Date,Acceptance_Criteria,Dependency,Status,Completion_Evidence
+MS-001,POA-001,Confirm application and account population,IAM Manager,2027-01-20,Approved population with system owners,Application inventory,Not Started,Population register and owner attestation
+MS-002,POA-001,Complete access certification,IAM Manager,2027-02-05,Owners review assigned access and record decisions,MS-001,Not Started,Dated review records
+MS-003,POA-001,Close or approve exceptions,IAM Manager,2027-02-15,All exceptions have disposition owner and due date,MS-002,Not Started,Exception closure and approval log
+MS-004,POA-002,Approve log review procedure,Security Operations Lead,2027-01-31,Scope sources frequency and escalation defined,Log source inventory,Not Started,Approved procedure
+MS-005,POA-002,Complete review sample,Security Operations Lead,2027-02-28,Reviews recorded with disposition and escalation,MS-004,Not Started,Redacted review samples
+MS-006,POA-003,Conduct tabletop exercise,Continuity Manager,2027-02-20,Relevant roles participate and objectives addressed,Approved recovery plan,Not Started,Attendance and exercise notes
+MS-007,POA-003,Approve lessons and action plan,Continuity Manager,2027-03-15,Lessons assigned to owners with dates,MS-006,Not Started,Approved report and action tracker
+MS-008,POA-004,Approve risk criteria and governance,Executive Sponsor,2027-01-31,Scales appetite and escalation approved,Executive meeting,Not Started,Approved methodology
+MS-009,POA-004,Obtain risk-owner sign-off,System Risk Owner,2027-02-28,Material risks have owner decisions,MS-008,Not Started,Signed risk review
+MS-010,POA-005,Confirm boundary and dependencies,System Owner,2027-02-01,Boundary and interfaces validated,System inventory,Not Started,Approved boundary diagram
+MS-011,POA-005,Document controls and inheritance,System Owner,2027-03-01,Applicable controls have implementation statements,MS-010,Not Started,SSP draft
+MS-012,POA-005,Approve system security plan,System Owner,2027-03-31,Version and review owner recorded,MS-011,Not Started,Approved SSP
