@@ -63,3 +63,13 @@ Do not treat missing evidence as proof of control failure. Record it as an evide
 ![Illustrative Current and Target Profile mockup](scenario-visuals/01-current-target-profile.svg)
 
 The image is an illustrative scenario mockup, not a screenshot of a live system. The category bars are visual cues only, not official NIST scores.
+
+
+## Additional assessment artefacts
+- [Organisation profile and scope](organisation-profile.md)
+- [Assessment questionnaire](assessment-questionnaire.csv)
+- [Gap analysis](gap-analysis.csv)
+- [Current Profile](current-profile.csv)
+- [Target Profile](target-profile.csv)
+- [Evidence request checklist](evidence-checklist.csv)
+- [Prioritised improvement plan](improvement-plan.csv)
