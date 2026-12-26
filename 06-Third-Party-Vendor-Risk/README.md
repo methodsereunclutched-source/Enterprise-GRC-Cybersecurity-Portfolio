@@ -27,3 +27,10 @@ Vendor and owner registered; tier justified; questionnaire/evidence tracked; evi
 “I completed a simulated third-party risk assessment for a SaaS supplier. I registered the service, assessed criticality and data sensitivity, issued due diligence questions, reviewed assurance evidence for scope and exceptions, recorded residual risks and proposed remediation conditions. Procurement/legal review contract terms and an authorised business owner makes the acceptance decision.”
 
 References: https://csrc.nist.gov/projects/cyber-supply-chain-risk-management and https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
+
+
+## SOC 2 report review
+- [SOC 2 report review checklist](soc2-report-review-checklist.csv)
+- [SOC 2 report review guide](soc2-report-review-guide.md)
+
+The fictional CloudDesk supplier has not supplied a SOC 2 report in this exercise. The correct conclusion is “not provided / unable to conclude,” not a fabricated report opinion or failed control.
