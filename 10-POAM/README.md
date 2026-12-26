@@ -25,3 +25,9 @@ Translate assessment findings into accountable, time-bound corrective actions wi
 
 ## Completion criteria
 Every action traces to a finding; cause is validated; milestones measurable; owner and dates present; closure evidence objective; status and escalation current. The analyst tracks and validates documentation; management accepts residual risk.
+
+
+## Scenario visual
+![Illustrative POA&M remediation flow](scenario-visuals/04-poam-remediation-flow.svg)
+
+This is an illustrative process mockup; all findings and actions are fictional.
