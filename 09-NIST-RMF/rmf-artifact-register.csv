@@ -1,7 +1,7 @@
 Artifact_ID,Artifact_Name,RMF_Step,Owner,Purpose,Status,Review_or_Approval,Linked_Project
 RMF-A01,System Boundary and Scope,Prepare,System Owner,Define system components users interfaces locations and dependencies,Draft,Owner approval required,02-NIST-CSF-2.0-Assessment
 RMF-A02,Roles and Responsibilities Matrix,Prepare,Executive Sponsor,Define AO system owner information owner control owners and assessor roles,Draft,Executive approval required,02-NIST-CSF-2.0-Assessment
-RMF-A03,Security Categorization, Categorize,Information Owner,Document information types C I A impact and rationale,Provisional,Authorised approval required,09-NIST-RMF
+RMF-A03,Security Categorization,Categorize,Information Owner,Document information types C I A impact and rationale,Provisional,Authorised approval required,09-NIST-RMF
 RMF-A04,Control Selection and Tailoring Record,Select,System Owner,Record baseline controls tailoring and applicability rationale,Not started,Security governance approval required,07-NIST-800-53-Control-Matrix
 RMF-A05,System Security Plan,Implement,System Owner,Describe system boundary controls and implementation status,Not started,System owner approval required,07-NIST-800-53-Control-Matrix
 RMF-A06,Security Assessment Plan,Assess,Assessment Lead,Define procedures evidence and assessment methods,Not started,Assessment lead approval required,07-NIST-800-53-Control-Matrix
