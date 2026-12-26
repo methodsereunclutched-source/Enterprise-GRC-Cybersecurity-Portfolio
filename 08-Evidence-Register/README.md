@@ -34,3 +34,9 @@ Assessment conclusion examples: Supports Design; Supports Implementation; Suppor
 
 ## Completion criteria
 All evidence IDs unique; control links traceable; owner and assessment period captured; validation separate from conclusion; gaps and exceptions linked to findings; sensitive source artefacts kept outside public GitHub.
+
+
+## Scenario visual
+![Illustrative evidence validation workflow](scenario-visuals/03-evidence-validation-workflow.svg)
+
+This is an illustrative process mockup; evidence metadata is synthetic.
