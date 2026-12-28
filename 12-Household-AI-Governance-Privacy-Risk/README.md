@@ -67,7 +67,7 @@ All tools listed above are open-source projects or open-source software. GitHub 
 | ISO/IEC 27001:2022 | Clauses 6, 8, 9, 10; selected Annex A controls | Risk treatment, operation, evaluation and improvement |
 | OWASP Top 10 for LLM Applications | Prompt injection, sensitive information disclosure, excessive agency, supply chain | AI application threat scenarios |
 
-This is a learning crosswalk, not a claim of compliance. Confirm current framework editions and authoritative control wording before using them in a real engagement. NIST AI RMF is voluntary and does not certify a system.
+This is a learning crosswalk, not a claim of compliance. Confirm current framework editions and authoritative control wording before using them in a real engagement. As of 27 December 2026, NIST states that AI RMF 1.0 is being revised and has published a draft Super Intelligence Risk Management Framework (SI RMF) 2.0 for comment. This project deliberately uses AI RMF 1.0 as its baseline and does not treat the draft as a final replacement; check NIST's current publications before applying the mapping in practice. NIST AI RMF is voluntary and does not certify a system.
 
 ## 6. Key deliverables
 
