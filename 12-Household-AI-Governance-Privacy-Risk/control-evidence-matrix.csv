@@ -1,0 +1,13 @@
+Control ID,Framework reference,Control objective,Proposed evidence request,Assessment procedure,Expected owner,Sample conclusion/status
+C-01,NIST SP 800-53 AC-6,AI has only minimum necessary access,Entity exposure list and assistant tool permissions,Compare exposed entities with approved allowlist; identify prohibited entities,Administrator,Not tested - evidence required
+C-02,NIST SP 800-53 AC-3,Access follows approved authorisations,User/role list and access approval record,Compare each account and role with approved access,Administrator,Not tested - evidence required
+C-03,NIST SP 800-53 AU-2/AU-6,Relevant actions are logged and reviewed,Audit log configuration and sample redacted event,Confirm events captured; inspect review ownership and frequency,Administrator,Not tested - evidence required
+C-04,NIST SP 800-53 SC-8,Data in transit is protected,Network/TLS configuration and integration settings,Identify data paths and verify transport protection,Administrator,Not tested - evidence required
+C-05,NIST SP 800-53 CM-6,Configuration changes are controlled,Configuration baseline and change record,Compare current settings with approved baseline; sample a change,Administrator,Not tested - evidence required
+C-06,NIST SP 800-53 CP-9,Backups protect system information,Backup schedule, storage protection and restore test,Inspect backup frequency and successful restore evidence,Administrator,Not tested - evidence required
+C-07,NIST AI RMF GOVERN,Accountability and AI policy are defined,AI use policy, named owner and approval matrix,Verify ownership and prohibited-use boundaries,Household owner,Design recommendation
+C-08,NIST AI RMF MAP,Context and impacts are identified,System inventory, data-flow map and stakeholder list,Trace data types, users, providers and trust boundaries,GRC analyst,Design recommendation
+C-09,NIST AI RMF MEASURE,AI behaviour is tested,Scenario test results and exception log,Inspect expected versus observed results and repeatability,GRC analyst,Not tested - evidence required
+C-10,NIST AI RMF MANAGE,Risks and incidents are treated,Risk register, POA&M and incident playbook,Trace high risks to assigned actions and closure evidence,Household owner,Design recommendation
+C-11,NIST SP 800-53 IR-4,Incidents are handled consistently,Incident procedure and tabletop record,Walk through report, contain, recover and lessons learned,Incident contact,Not tested - evidence required
+C-12,NIST SP 800-53 RA-3,Risks are assessed before deployment,Approved risk assessment and management decision,Confirm scope, scoring, treatment and documented acceptance,Household owner,Not tested - evidence required
