@@ -1,0 +1,9 @@
+Evidence ID,Control ID,Artifact requested,Owner,Period,Validation procedure,Classification,Status,Limitation
+EV-001,C-01,Assistant entity exposure allowlist,Administrator,Pre-pilot,Compare with approved minimum access list,Restricted,Requested,No live configuration supplied
+EV-002,C-02,User and role export,Administrator,Pre-pilot,Compare accounts with approvals,Restricted,Requested,Synthetic project only
+EV-003,C-03,Redacted audit event sample,Administrator,Last 30 days,Verify event fields and review evidence,Restricted,Requested,No production logs supplied
+EV-004,C-04,Integration transport configuration,Administrator,Current,Review documented data paths and TLS settings,Restricted,Requested,No live network evidence supplied
+EV-005,C-05,Configuration baseline and change approval,Administrator,Current,Sample one change and compare to baseline,Internal,Requested,No deployed baseline supplied
+EV-006,C-06,Backup and restore test record,Administrator,Most recent test,Inspect result and recovery evidence,Restricted,Requested,No restore test performed
+EV-007,C-07,AI use policy and approval matrix,System owner,Current,Verify owner and prohibited actions,Internal,Proposed,Design document only
+EV-008,C-09,Scenario test execution records,GRC analyst,Pre-pilot,Inspect actual results and supporting traces,Internal,Not executed,Test plan is not proof of testing
