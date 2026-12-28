@@ -1,0 +1,6 @@
+Asset ID,Component,Function,Data accessed,Processing location,Privilege,Owner,Key concern,Review status
+AI-01,Home Assistant Assist,User interaction and automation orchestration,Approved chore and pantry summaries,Local host,Restricted daily user,System owner,Excessive entity exposure,Proposed
+AI-02,Ollama,Optional local inference,Only minimised prompt context,Local host,No direct admin credentials,Technical administrator,Model integrity and host security,Optional
+AI-03,Grocy,Inventory and chore records,Item names quantities due dates,Local host,Read-only integration account,Data owner,Accuracy and access control,Proposed
+AI-04,Human approval step,Review and approve consequential outputs,Shopping draft and proposed changes,Human-controlled,Authorised adult approver,Household owner,Approval bypass,Required
+AI-05,External model provider,Not enabled in baseline,No data permitted unless approved,External,No access in baseline,Privacy owner,Data transfer and retention,Disabled
