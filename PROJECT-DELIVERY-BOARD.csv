@@ -16,3 +16,9 @@ SOC2,SOC 2,Reporting,Prepare readiness summary,Associate GRC Analyst,Medium,Not 
 TPRM,Vendor Risk,Initiation,Register supplier and determine tier,Associate GRC Analyst,High,Not started,Business owner,Vendor inventory
 TPRM,Vendor Risk,Assessment,Issue questionnaire and review assurance evidence,Associate GRC Analyst,High,Not started,Supplier response,Evidence review
 TPRM,Vendor Risk,Treatment,Document decision and remediation plan,Associate GRC Analyst,High,Not started,Risk owner review,Decision memo
+HAI,Household AI Governance,Initiation,Define AI use cases scope stakeholders and prohibited actions,Associate GRC Analyst,High,Not started,Scenario owner,Scope and system description
+HAI,Household AI Governance,Inventory,Map AI components data flows trust boundaries and privileges,Associate GRC Analyst,High,Not started,Scope approved,AI inventory and data flow
+HAI,Household AI Governance,Assessment,Assess privacy AI and cybersecurity risks,Associate GRC Analyst,High,Not started,System inventory,Risk register
+HAI,Household AI Governance,Controls,Map selected NIST AI RMF CSF and 800-53 controls to evidence,Associate GRC Analyst,High,Not started,Risk assessment,Control evidence matrix
+HAI,Household AI Governance,Testing,Run tabletop scenarios and document actual results,Associate GRC Analyst,High,Not started,Test plan,Completed test record
+HAI,Household AI Governance,Reporting,Present residual risks recommendations and human approval gates,Associate GRC Analyst,High,Not started,Validated evidence,Management assessment report
