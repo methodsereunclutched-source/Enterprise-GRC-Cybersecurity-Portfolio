@@ -14,6 +14,8 @@ Practical, defensive, non-technical portfolio projects for an Associate GRC Anal
 
 Additional projects: [Agentic capability defensive assessment](01-Agentic-Offensive-Framework-GRC/) and [ISO/IEC 27001:2022 gap analysis](03-ISO-27001-Gap-Analysis/).
 
+11. [Project 12 – Household AI Governance & Privacy Risk](12-Household-AI-Governance-Privacy-Risk/) – AI use-case boundaries, NIST AI RMF mapping, privacy risks, human approval gates, scenario tests and evidence.
+
 ## Start here
 - [Master implementation guide](PROJECT-IMPLEMENTATION-GUIDE.md) – tool setup, project sequence, 30-day schedule and completion gates.
 - [Open-source toolchain](OPEN-SOURCE-TOOLCHAIN.md).
